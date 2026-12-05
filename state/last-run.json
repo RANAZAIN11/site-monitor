@@ -1,81 +1,105 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-05",
   "open": {
-    "55219aff0fbf1a23": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "968276e07c848a8c": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Aabgina",
-      "label": "aabgina",
-      "url": "https://sahibas.com/products/aabgina",
+      "title": "Sunshine",
+      "label": "sunshine",
+      "url": "https://sahibas.com/products/sunshine",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
-    "6b7df4ce772b4ba0": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "7ac7463559d1dd07": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Sibah",
-      "label": "sibah",
-      "url": "https://sahibas.com/products/sibah",
+      "title": "Gulban Maroon",
+      "label": "gulban-maroon",
+      "url": "https://sahibas.com/products/gulban-maroon",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
-    "8cbf2a6432e7cc19": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "804646c862eaf792": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Alish Rust",
-      "label": "alish-rust",
-      "url": "https://sahibas.com/products/alish-rust",
+      "title": "Erilys Ivory",
+      "label": "erilys-ivory",
+      "url": "https://sahibas.com/products/erilys-ivory",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
-    "2bc50690e86003d9": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "633f6f8033a013ce": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Purella Navy",
-      "label": "purella-navy",
-      "url": "https://sahibas.com/products/purella-navy",
+      "title": "Anamta",
+      "label": "anamta",
+      "url": "https://sahibas.com/products/anamta",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
-    "2133c9efed9003f3": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "ab1f3b944c1b4f4f": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Dahr",
-      "label": "dahr",
-      "url": "https://sahibas.com/products/dahr",
+      "title": "Tazkiya",
+      "label": "tazkiya",
+      "url": "https://sahibas.com/products/tazkiya",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
-    "3bca145929b2ad05": {
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04",
+    "3add740ebf6194ec": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Nayal",
-      "label": "nayal",
-      "url": "https://sahibas.com/products/nayal",
+      "title": "Veronica",
+      "label": "veronica",
+      "url": "https://sahibas.com/products/veronica",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
+    },
+    "40ae88d572710814": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "catalogue",
+      "category": "stock",
+      "sev": "HIGH",
+      "title": "Raaina",
+      "label": "raaina",
+      "url": "https://sahibas.com/products/raaina",
+      "problem": "All variants are out of stock / unavailable for purchase.",
+      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
+    },
+    "aadb90edbffc5f90": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "catalogue",
+      "category": "description",
+      "sev": "MED",
+      "title": "Bareera Black",
+      "label": "bareera-black",
+      "url": "https://sahibas.com/products/bareera-black",
+      "problem": "Description is identical/copy-pasted from \"Bareera\" (/products/bareera).",
+      "fix": "Write a unique description for \"Bareera Black\" — duplicate content hurts SEO and looks lazy to buyers."
     },
     "b279f5ed4274ff7f": {
       "firstSeen": "2026-09-05",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "seo",
       "category": "seo",
       "sev": "LOW",
@@ -87,7 +111,7 @@
     },
     "544787613e12dde2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "seo",
       "category": "seo",
       "sev": "MED",
@@ -99,7 +123,7 @@
     },
     "ffd5963ceeb8f7a8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "seo",
       "category": "seo",
       "sev": "LOW",
@@ -111,7 +135,7 @@
     },
     "9a5d8134c4851096": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "seo",
       "category": "seo",
       "sev": "LOW",
@@ -123,7 +147,7 @@
     },
     "49bd32cbf3e30c5c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -133,21 +157,9 @@
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "9f947941bca314a7": {
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Nayal",
-      "label": "nayal",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8121818611766",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "9e23a8daad8dcaaa": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -159,7 +171,7 @@
     },
     "eee6bd5abbe1d26f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -171,7 +183,7 @@
     },
     "379455a0db7b3c75": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -183,7 +195,7 @@
     },
     "f71364c6663e68ae": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -195,7 +207,7 @@
     },
     "120ff075c9da81a0": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -207,7 +219,7 @@
     },
     "99d1b16c54e509a1": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -219,7 +231,7 @@
     },
     "0f5c0831880e9444": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -231,7 +243,7 @@
     },
     "e026befa0bd3acf9": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -243,19 +255,19 @@
     },
     "aa344295bd14d450": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Seemab - Beige",
       "label": "seemab-beige-1",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8128402849846",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
+      "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "1bbf8d57e42695d7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -267,7 +279,7 @@
     },
     "644941a8e726fd47": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "media",
       "sev": "MED",
@@ -279,7 +291,7 @@
     },
     "e53815b9caf768f7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -291,7 +303,7 @@
     },
     "b10d8aa9883f5798": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -303,7 +315,7 @@
     },
     "4ebfee931bb0347f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -315,7 +327,7 @@
     },
     "79b38d127e359c98": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -327,7 +339,7 @@
     },
     "9ced867f4390888b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -339,7 +351,7 @@
     },
     "28249df094a59ddd": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -351,7 +363,7 @@
     },
     "0ff75e2d81bc04e4": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -363,7 +375,7 @@
     },
     "df4046ea7a6bb8b0": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -373,21 +385,21 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "0d4766c96d55fde6": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+    "c147c47f5fc69122": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
-      "sev": "MED",
+      "sev": "HIGH",
       "title": "Raaina",
       "label": "raaina",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8130032730166",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "29aa5232efb2fded": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -399,7 +411,7 @@
     },
     "b62707f6a5ad1ebd": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -411,7 +423,7 @@
     },
     "c11110bbcc3ad9b2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -423,7 +435,7 @@
     },
     "a30000122c85bb9b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -435,7 +447,7 @@
     },
     "db2e52dde72056fa": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -445,21 +457,9 @@
       "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "ef1861888f86eeef": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "MED",
-      "title": "Phool",
-      "label": "phool",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8132464672822",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
-    },
     "a41ed5535a7bccdb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -471,7 +471,7 @@
     },
     "7c70ec17cd41f80d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -483,7 +483,7 @@
     },
     "3987686a3b0e181d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -495,7 +495,7 @@
     },
     "0490f931ea2664fd": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -507,7 +507,7 @@
     },
     "2988abcee1b6142a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -519,7 +519,7 @@
     },
     "d78cdadc62debd16": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -531,7 +531,7 @@
     },
     "6210aed9dbf384e6": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -543,7 +543,7 @@
     },
     "412c9f0a2a5f2321": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -555,7 +555,7 @@
     },
     "22e5f23471c1fd35": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -567,7 +567,7 @@
     },
     "8b1f86f4041f5f10": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -579,7 +579,7 @@
     },
     "d7db34d1249e8cf8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -589,21 +589,9 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "48bab2799958acc2": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Purella Navy",
-      "label": "purella-navy",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8138470654006",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "131e1cc2b56aca91": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -615,7 +603,7 @@
     },
     "2a3e17769a113bb2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -627,7 +615,7 @@
     },
     "d778e4ce889191d1": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -639,7 +627,7 @@
     },
     "e5411cf88695a90c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -651,7 +639,7 @@
     },
     "a0b05748f8363e61": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -663,7 +651,7 @@
     },
     "bd0d9ca8ba42454f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -675,7 +663,7 @@
     },
     "922f18fbf65c7e2a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -687,7 +675,7 @@
     },
     "216af8f475770f2b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -699,7 +687,7 @@
     },
     "78fb170dc6ab0e7c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -711,7 +699,7 @@
     },
     "c37c3a7e2737324f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -723,7 +711,7 @@
     },
     "49b9e4dfbd7de8e4": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -735,7 +723,7 @@
     },
     "7df09e6ad06993ba": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -747,7 +735,7 @@
     },
     "029ed0dfd6f1c369": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -759,7 +747,7 @@
     },
     "5a83fef6b37ac35c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -771,7 +759,7 @@
     },
     "fee112920af9d85d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -783,7 +771,7 @@
     },
     "5fe406fce7b52fc5": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -795,7 +783,7 @@
     },
     "94da0f765a1d7f20": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -807,7 +795,7 @@
     },
     "fdf1e4aeecc4be8a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -819,7 +807,7 @@
     },
     "9100e5aaeea6ce4c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -831,7 +819,7 @@
     },
     "f31e850bc248d9ec": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -843,7 +831,7 @@
     },
     "de72da67be93bd72": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -855,7 +843,7 @@
     },
     "77406e461951ad13": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -867,7 +855,7 @@
     },
     "717830ee5f5bbf15": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -879,7 +867,7 @@
     },
     "0fdda3b502eca2e5": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -891,7 +879,7 @@
     },
     "4535bf0a2e9194a8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -903,7 +891,7 @@
     },
     "04dea92e1116f4eb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -915,7 +903,7 @@
     },
     "73e6556b538bf4ef": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -927,7 +915,7 @@
     },
     "92746dbdb3ecb21d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -939,7 +927,7 @@
     },
     "72af897c94757d0b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -951,7 +939,7 @@
     },
     "c0511075de26e0ad": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -963,7 +951,7 @@
     },
     "8db73cf0a064ea9a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -975,7 +963,7 @@
     },
     "1c6e61ca9ed9f67c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -987,7 +975,7 @@
     },
     "67b0a83dc805e131": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -999,7 +987,7 @@
     },
     "7802763dd509a821": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1011,7 +999,7 @@
     },
     "58319cdc93e5c550": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1023,7 +1011,7 @@
     },
     "f7722ba782ce698f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1035,19 +1023,19 @@
     },
     "584d850cd0c5b239": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Roam Black",
       "label": "roam-black",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153751486518",
-      "problem": "Only 3 unit(s) left in total across all sizes.",
+      "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "0ea826a470e2934a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1059,7 +1047,7 @@
     },
     "3c42b61f83786da0": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1071,7 +1059,7 @@
     },
     "e9df62ab6c4bcff8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1083,7 +1071,7 @@
     },
     "562fb0caf76a4b2f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1095,7 +1083,7 @@
     },
     "beba94326d01507a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1107,7 +1095,7 @@
     },
     "20d34a020c25f109": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1119,7 +1107,7 @@
     },
     "8076884cc863b599": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1131,7 +1119,7 @@
     },
     "ba99cf93afd2e066": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1143,7 +1131,7 @@
     },
     "b58d65de0b8b5bb2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1155,7 +1143,7 @@
     },
     "494df1ac98ac0025": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1167,7 +1155,7 @@
     },
     "e2e7b6685c3a2fa2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1179,7 +1167,7 @@
     },
     "32cbd06987e71733": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1191,7 +1179,7 @@
     },
     "9c131babf9283d82": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1203,7 +1191,7 @@
     },
     "ea86f9f633c52e96": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1215,7 +1203,7 @@
     },
     "09e3654fc9a549f0": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1227,7 +1215,7 @@
     },
     "4088a130d856f83f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1237,9 +1225,45 @@
       "problem": "Variant \"L\": compare-at price (9999) is more than 2.2x the selling price (4000) — an implausible discount.",
       "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
     },
+    "f3ea992f11e377a3": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "HIGH",
+      "title": "Veil",
+      "label": "veil",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8279193157686",
+      "problem": "Tagged for BOTH seasons at once: 1 Pc Summer + 1 Pc Winter. It will appear in the summer and the winter catalogue.",
+      "fix": "Keep only the correct season tag. If it genuinely sells year-round, set custom.season to All Season and pick one tag."
+    },
+    "f5e70960adcfa717": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "HIGH",
+      "title": "Veil",
+      "label": "veil",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8279193157686",
+      "problem": "Tagged \"1 Pc Summer\" but the Season metafield says \"Winter Wear\". Tag and metafield disagree.",
+      "fix": "Set custom.season to \"Summer Wear\", or fix the tag."
+    },
+    "23cd785f9bc8efa1": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Veil",
+      "label": "veil",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8279193157686",
+      "problem": "shirt fabric is \"Linen\" (a winter fabric) but the product is tagged summer.",
+      "fix": "Either re-tag it as winter, or correct the fabric value."
+    },
     "b58b220e6e3b928f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1251,7 +1275,7 @@
     },
     "e4e4bd46016f82d4": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1263,7 +1287,7 @@
     },
     "b1cbc2ecb7085bf8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1275,7 +1299,7 @@
     },
     "b5db0ff7dbe87925": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1287,7 +1311,7 @@
     },
     "4eceff5a076bae0f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1299,7 +1323,7 @@
     },
     "045dd57105de3668": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1311,7 +1335,7 @@
     },
     "b5f9dfdeeb69d3a2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1323,7 +1347,7 @@
     },
     "ed8028638c5764cd": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1335,7 +1359,7 @@
     },
     "414f00e3a67f4c85": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1347,7 +1371,7 @@
     },
     "ca9fd1d3a37bbeb7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1359,7 +1383,7 @@
     },
     "9986a7ca54d35e9d": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1371,7 +1395,7 @@
     },
     "c30c1d1ce3a1b961": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1383,7 +1407,7 @@
     },
     "34a8ee6ddce997e5": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1395,7 +1419,7 @@
     },
     "88660bf46ce69f35": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1407,7 +1431,7 @@
     },
     "011621ce73bcfa94": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1419,7 +1443,7 @@
     },
     "c36eab46efd31ea0": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1431,7 +1455,7 @@
     },
     "d0f8702aaf31d563": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1441,21 +1465,9 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "3e79ade902b8adf5": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "MED",
-      "title": "Mehwar",
-      "label": "mehwar",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8293605474358",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
-    },
     "457c980949c215ea": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1467,7 +1479,7 @@
     },
     "71b06d96c9b00838": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1479,7 +1491,7 @@
     },
     "7d98fd631a0ba2db": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1491,7 +1503,7 @@
     },
     "7e26a82ef3b7e84d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1503,7 +1515,7 @@
     },
     "0e33d8e555bfc349": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1515,7 +1527,7 @@
     },
     "ac1c932963e13443": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1527,7 +1539,7 @@
     },
     "81e94a233eeb9f07": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1539,7 +1551,7 @@
     },
     "4279313bea1b9e90": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1551,7 +1563,7 @@
     },
     "92947a505f30956d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1563,19 +1575,19 @@
     },
     "6557e29e561ec1aa": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Meerub Skin",
       "label": "meerub-skin",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8306530779190",
-      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "b696ca8f689c5930": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1587,7 +1599,7 @@
     },
     "d1c03b445e23e75d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1599,7 +1611,7 @@
     },
     "47e46ae0e402161a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1611,7 +1623,7 @@
     },
     "cf7afc4e7928c231": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1623,7 +1635,7 @@
     },
     "e2cac70621e09d74": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1635,7 +1647,7 @@
     },
     "016db47e44442696": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1647,7 +1659,7 @@
     },
     "89a482eee4462218": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1659,7 +1671,7 @@
     },
     "bd74c8a8f12263e7": {
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1671,7 +1683,7 @@
     },
     "ff14e1b716f537ef": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1683,7 +1695,7 @@
     },
     "865bfc36c2ce85a7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1695,7 +1707,7 @@
     },
     "58e7bbd8631ca219": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1707,7 +1719,7 @@
     },
     "63ab22e52664f31f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1719,7 +1731,7 @@
     },
     "d2f139058c6558b0": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1731,7 +1743,7 @@
     },
     "2979f7795ddddf84": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1743,7 +1755,7 @@
     },
     "7232042300484413": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1755,7 +1767,7 @@
     },
     "3a449b342744a205": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1767,7 +1779,7 @@
     },
     "36d95ff6f90e8e5c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1779,7 +1791,7 @@
     },
     "c5e23448a8e92404": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1791,7 +1803,7 @@
     },
     "3f1372145e0dbb95": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1803,7 +1815,7 @@
     },
     "4ae8c7edca3e7768": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1815,7 +1827,7 @@
     },
     "a60eb14ed6ce6e93": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1825,21 +1837,21 @@
       "problem": "During this sale, the retail price (2960) is at or below the wholesale price (3900). This is a loss if the sale is not intentional.",
       "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
     },
-    "9c7ee894e19a7f39": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+    "2b2a37f7027aabc2": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
-      "sev": "MED",
+      "sev": "HIGH",
       "title": "Veronica",
       "label": "veronica",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8465469866038",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "2d5c2b632f4cc72a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1851,7 +1863,7 @@
     },
     "4dfb145717100187": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1863,7 +1875,7 @@
     },
     "79319282657489cc": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1875,7 +1887,7 @@
     },
     "5bcca11b1cf5182b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1887,7 +1899,7 @@
     },
     "fc15a27b2f6a8195": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1899,7 +1911,7 @@
     },
     "a62d589623376f4b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1911,7 +1923,7 @@
     },
     "5bd113b246996941": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1923,7 +1935,7 @@
     },
     "2b104b5ae2a8e789": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1935,7 +1947,7 @@
     },
     "ed94d4e895437714": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1947,7 +1959,7 @@
     },
     "ef08a3eaf4783de7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1959,7 +1971,7 @@
     },
     "44745887344c58b7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -1971,7 +1983,7 @@
     },
     "c79b76c5e09fd271": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -1983,7 +1995,7 @@
     },
     "cc7ab9f85deaa18d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -1995,7 +2007,7 @@
     },
     "b2dff3a815fb0935": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2007,7 +2019,7 @@
     },
     "241b6271d6d12b59": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2019,7 +2031,7 @@
     },
     "a1812dc6ae8546be": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2031,7 +2043,7 @@
     },
     "eb14515b82331cba": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2043,7 +2055,7 @@
     },
     "d39b654e1f450c07": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2055,7 +2067,7 @@
     },
     "8f6c6a506ffd4b8d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2067,7 +2079,7 @@
     },
     "33fbe66358773ac3": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2079,7 +2091,7 @@
     },
     "94ded91843001f99": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2091,7 +2103,7 @@
     },
     "a9f60bd5e801c1cf": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2103,7 +2115,7 @@
     },
     "daa35b49b4716713": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2115,7 +2127,7 @@
     },
     "ab4f6ddef3b5d830": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2127,7 +2139,7 @@
     },
     "cafca9163aadea85": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2139,7 +2151,7 @@
     },
     "9d1c7ed0e2204bbf": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2151,7 +2163,7 @@
     },
     "29a00feb49414496": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2163,7 +2175,7 @@
     },
     "2be590d016441737": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2175,7 +2187,7 @@
     },
     "059d5eafcedf8a60": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2187,7 +2199,7 @@
     },
     "329a8bb19cea0886": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2199,7 +2211,7 @@
     },
     "27e4b60c2ef9e94c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2211,7 +2223,7 @@
     },
     "60a8aa37f3e06f06": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2223,7 +2235,7 @@
     },
     "51c3d4dba419207e": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2235,7 +2247,7 @@
     },
     "46f7fd7b71ecc0f8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "seo_meta",
       "sev": "MED",
@@ -2247,7 +2259,7 @@
     },
     "b811243f190f4254": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2259,7 +2271,7 @@
     },
     "0e4911735b5ba02f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2271,7 +2283,7 @@
     },
     "67d068a580f2179d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2283,7 +2295,7 @@
     },
     "0d33d9ff2aa043aa": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2295,7 +2307,7 @@
     },
     "b77bdb674c85a4a9": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2307,7 +2319,7 @@
     },
     "e6a62f1545cd39be": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2319,7 +2331,7 @@
     },
     "65485a3abbb04f25": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2331,7 +2343,7 @@
     },
     "3228575ce7654daf": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2343,7 +2355,7 @@
     },
     "7e660c18f20ad042": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2355,7 +2367,7 @@
     },
     "c4dfc12769576bb2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2367,7 +2379,7 @@
     },
     "885380a90ba8f773": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2379,7 +2391,7 @@
     },
     "45d432317cff8cf4": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2391,7 +2403,7 @@
     },
     "8ee34a6f61ebf2ca": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2403,7 +2415,7 @@
     },
     "e7aab39369b97d72": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2415,7 +2427,7 @@
     },
     "c4b2b87188e7077d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2427,7 +2439,7 @@
     },
     "a46874998f80ffe5": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2439,7 +2451,7 @@
     },
     "d96fa6e30b2717bd": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2451,7 +2463,7 @@
     },
     "e24345634eaaf139": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2463,7 +2475,7 @@
     },
     "024ab92a29ff8996": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2475,7 +2487,7 @@
     },
     "2f39a5cfcef52182": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2487,7 +2499,7 @@
     },
     "2695c118df792a81": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2499,7 +2511,7 @@
     },
     "d5cb8dfeb9f12eca": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2511,7 +2523,7 @@
     },
     "7c6767c26056a95e": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2523,7 +2535,7 @@
     },
     "139ab39625b2057c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2535,7 +2547,7 @@
     },
     "6668b13e21563c17": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2547,7 +2559,7 @@
     },
     "ad6660e7c449f844": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2559,7 +2571,7 @@
     },
     "8dbb987b0e744233": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2571,7 +2583,7 @@
     },
     "f884fafc97204cfa": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2583,7 +2595,7 @@
     },
     "65bd04546e902fc2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2595,7 +2607,7 @@
     },
     "86312008b524d7a8": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2607,7 +2619,7 @@
     },
     "9e4f4f34b664dc95": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2619,7 +2631,7 @@
     },
     "159e52d340418f6e": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2631,7 +2643,7 @@
     },
     "9d190a471d4d2847": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2643,7 +2655,7 @@
     },
     "66423c87dded5b56": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2655,7 +2667,7 @@
     },
     "e6f44fa7662a0938": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2667,7 +2679,7 @@
     },
     "4df515480aab3380": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2679,7 +2691,7 @@
     },
     "a9a47a07cd7e9752": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2691,7 +2703,7 @@
     },
     "3717dfbe3acb59cb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2703,7 +2715,7 @@
     },
     "66d36e12b3a6a724": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2715,7 +2727,7 @@
     },
     "f652a0fd977af8f2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2727,7 +2739,7 @@
     },
     "c43dd73b71f43f10": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2739,7 +2751,7 @@
     },
     "b307672b63d03d87": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2751,7 +2763,7 @@
     },
     "4135972ee651c297": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2763,7 +2775,7 @@
     },
     "fd882e980e1b24ed": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2775,7 +2787,7 @@
     },
     "98813177eb2e343c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2785,9 +2797,45 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "7f83fad9b16f30ea": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "HIGH",
+      "title": "Veil Peach",
+      "label": "veil-peach",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8814401716278",
+      "problem": "Tagged for BOTH seasons at once: 1 Pc Summer + 1 Pc Winter. It will appear in the summer and the winter catalogue.",
+      "fix": "Keep only the correct season tag. If it genuinely sells year-round, set custom.season to All Season and pick one tag."
+    },
+    "d85f5a684f1e741d": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "HIGH",
+      "title": "Veil Peach",
+      "label": "veil-peach",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8814401716278",
+      "problem": "Tagged \"1 Pc Summer\" but the Season metafield says \"Winter Wear\". Tag and metafield disagree.",
+      "fix": "Set custom.season to \"Summer Wear\", or fix the tag."
+    },
+    "9c7c0fdc251cc8e0": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Veil Peach",
+      "label": "veil-peach",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8814401716278",
+      "problem": "shirt fabric is \"Linen\" (a winter fabric) but the product is tagged summer.",
+      "fix": "Either re-tag it as winter, or correct the fabric value."
+    },
     "c7e00135bc26c407": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2797,9 +2845,21 @@
       "problem": "During this sale, the retail price (4200) is at or below the wholesale price (4650). This is a loss if the sale is not intentional.",
       "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
     },
+    "6ed843b6b2e89023": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Cornflower Black",
+      "label": "cornflower-black",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8855859200054",
+      "problem": "Only 3 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "9aa0ed7398f90015": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2811,7 +2871,7 @@
     },
     "c2bf62abf2275165": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2823,7 +2883,7 @@
     },
     "a23cfc6dfb380038": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2835,7 +2895,7 @@
     },
     "868728835bb823ed": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2847,7 +2907,7 @@
     },
     "176ca2ceedad5dfb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2859,7 +2919,7 @@
     },
     "523490c5b45070ff": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2871,7 +2931,7 @@
     },
     "94218a9d8f77821b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2883,7 +2943,7 @@
     },
     "9b76611295517999": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -2895,7 +2955,7 @@
     },
     "7638b6b1d1feaa9a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2907,7 +2967,7 @@
     },
     "e530cf5abbe6e66b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2919,7 +2979,7 @@
     },
     "4bfb0b7c56b46182": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2931,7 +2991,7 @@
     },
     "2444053181478472": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2943,7 +3003,7 @@
     },
     "644fd3aaaad48b6a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2955,7 +3015,7 @@
     },
     "0bba911c5d5d0706": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -2967,7 +3027,7 @@
     },
     "d7d034694a3f803b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2979,7 +3039,7 @@
     },
     "dd0b9a76f0f63628": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -2991,7 +3051,7 @@
     },
     "ca4368f1c1608c9d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3003,7 +3063,7 @@
     },
     "2cc7c994411832f2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3015,7 +3075,7 @@
     },
     "be290e6d118b9b11": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3027,7 +3087,7 @@
     },
     "5fb1956955a8da9b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3039,7 +3099,7 @@
     },
     "97dc9784f138e446": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3051,7 +3111,7 @@
     },
     "e099f45f990f9777": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3063,7 +3123,7 @@
     },
     "092fca85e52034b2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3075,7 +3135,7 @@
     },
     "acf35d74170c621b": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3087,7 +3147,7 @@
     },
     "817cb1fdc85f4c53": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3099,7 +3159,7 @@
     },
     "d5e0a6d916c050d2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3111,7 +3171,7 @@
     },
     "3de6b24fda6ead07": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3123,7 +3183,7 @@
     },
     "fbf67bfd37b0ba81": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3135,7 +3195,7 @@
     },
     "b0aee92dc88483ca": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3147,7 +3207,7 @@
     },
     "e1ae368d13c95253": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3159,7 +3219,7 @@
     },
     "c0abc8e48a31f465": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3171,7 +3231,7 @@
     },
     "2aa6af92c0bca866": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3183,7 +3243,7 @@
     },
     "1f70e86b1a5d459a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3195,7 +3255,7 @@
     },
     "39aa92f306c45d56": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3207,7 +3267,7 @@
     },
     "d9ffa8c7d925d697": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3219,7 +3279,7 @@
     },
     "1de0517df9fe9ceb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3231,7 +3291,7 @@
     },
     "e5eadd834cfd3aad": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3243,7 +3303,7 @@
     },
     "4fd2c6d3bfc0cd2f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3255,7 +3315,7 @@
     },
     "852a2937bc0fe0bb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3267,7 +3327,7 @@
     },
     "a6da6e3b0a53ff56": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3279,7 +3339,7 @@
     },
     "fa5b482b7d1f65e1": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3291,7 +3351,7 @@
     },
     "82fa4ba3fbc90433": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3303,7 +3363,7 @@
     },
     "0336a9ac03f2d037": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3315,7 +3375,7 @@
     },
     "8b076cdcfd216078": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3327,7 +3387,7 @@
     },
     "3a7cacc9d68e5798": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3339,7 +3399,7 @@
     },
     "2231d37451598fa2": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3351,7 +3411,7 @@
     },
     "50300fb332c4eed4": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3363,7 +3423,7 @@
     },
     "8152e3fce97d4efc": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3375,7 +3435,7 @@
     },
     "9c79886f340927d3": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3387,7 +3447,7 @@
     },
     "224f54b44a807f70": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3399,7 +3459,7 @@
     },
     "e23452f038c11cad": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3411,7 +3471,7 @@
     },
     "8e2da1c85ba440c5": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3423,7 +3483,7 @@
     },
     "7be49fcbf6ca29c7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3435,7 +3495,7 @@
     },
     "1f4a371f887da7fd": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3447,7 +3507,7 @@
     },
     "14c4a940a503232f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3459,7 +3519,7 @@
     },
     "715c28b9f71a2da6": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3469,9 +3529,21 @@
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "31859ce96634c55b": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Aatishbaan",
+      "label": "aatishbaan",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9117405904950",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "ba70c39fb9b9680b": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3483,7 +3555,7 @@
     },
     "8fd28f39fa3f57eb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3495,7 +3567,7 @@
     },
     "24956e0ebd11ef20": {
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3507,31 +3579,31 @@
     },
     "436293de07f54e11": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Pareesa Blue",
       "label": "pareesa-blue",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9190963773494",
-      "problem": "Only 3 unit(s) left in total across all sizes.",
+      "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "7617df525d854e2d": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Shabpareek Black",
       "label": "shabpareek-black",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9196060934198",
-      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "82480453c84ee2ff": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3543,7 +3615,7 @@
     },
     "1fe2790d8b1d2137": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3555,7 +3627,7 @@
     },
     "98c367c711d1d877": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3567,7 +3639,7 @@
     },
     "7335f1f64338e612": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3579,7 +3651,7 @@
     },
     "99e9f8808a24543e": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3591,7 +3663,7 @@
     },
     "8a9d797d110d420a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3603,7 +3675,7 @@
     },
     "f329b35796922345": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3615,7 +3687,7 @@
     },
     "142e57d79fc58145": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3627,7 +3699,7 @@
     },
     "e7df3c0cb81eb224": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3639,7 +3711,7 @@
     },
     "771c727c25b3217e": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3649,21 +3721,33 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "37a8510d9020a993": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+    "4d9c2747e64e2205": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
+      "title": "Paarizaad Maroon",
+      "label": "paarizaad-maroon",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9287024705590",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
+    "f5112996d75c5daf": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "HIGH",
       "title": "Gulban Maroon",
       "label": "gulban-maroon",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9296528670774",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "1315600b68ce0b4a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3675,7 +3759,7 @@
     },
     "1acf980ceddbf3b6": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3687,7 +3771,7 @@
     },
     "df07a7c4cf69b842": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3699,7 +3783,7 @@
     },
     "89d9d88d6e2fc523": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3711,7 +3795,7 @@
     },
     "498dcc8f98e8043e": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -3723,7 +3807,7 @@
     },
     "4e145e5ac7f7407c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3735,43 +3819,43 @@
     },
     "37545cd809353e58": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Saliha",
       "label": "saliha",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9315650207798",
-      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "9d0d8157629c9a95": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+    "b60741e57c14db09": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
-      "sev": "MED",
+      "sev": "HIGH",
       "title": "Erilys Ivory",
       "label": "erilys-ivory",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9315695362102",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
-    "e71230b064cd67bd": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+    "c192a4f6c06844dc": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
-      "sev": "MED",
+      "sev": "HIGH",
       "title": "Tazkiya",
       "label": "tazkiya",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9320173043766",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "ac80c71c96b35734": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3783,7 +3867,7 @@
     },
     "bdf33b0c12e1082d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3795,7 +3879,7 @@
     },
     "fb7d55b94a36d99c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3807,7 +3891,7 @@
     },
     "8215a2b7c387219c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3819,7 +3903,7 @@
     },
     "fc7ad4d2fcb96668": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3829,9 +3913,21 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "b9f1ff7106c47c29": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Sabista Pista",
+      "label": "sabista-pista",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9380129636406",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "115db1cf427d864e": {
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3843,7 +3939,7 @@
     },
     "20d40188b5290f0c": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3853,21 +3949,21 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "850241773f012b39": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+    "c814eb77778a1b5b": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
-      "sev": "MED",
+      "sev": "HIGH",
       "title": "Anamta",
       "label": "anamta",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9406043586614",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "ac6490a6a80e8558": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3879,7 +3975,7 @@
     },
     "f19e56672ef9696c": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3889,33 +3985,21 @@
       "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "911924dad1b6735f": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "2b70b429eb11e30c": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "HIGH",
-      "title": "Dahr",
-      "label": "dahr",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9473737523254",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
-    "e1b18a49f12d330e": {
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "MED",
       "title": "Sunshine",
       "label": "sunshine",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9479152435254",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "66d7a185889e3b34": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3927,7 +4011,7 @@
     },
     "6b55b47444bd9b02": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3939,7 +4023,7 @@
     },
     "4875af21f761d8d4": {
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3951,7 +4035,7 @@
     },
     "6dcecdb61b22d72b": {
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3961,9 +4045,21 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "cf01015b5bcf3eb2": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Aquamarine Khaddar",
+      "label": "aquamarine-khaddar",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9567464751158",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "fd9dbab8acf041ca": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "HIGH",
@@ -3975,7 +4071,7 @@
     },
     "8687e994881b462d": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -3987,7 +4083,7 @@
     },
     "923fbdcec50b7ce5": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "MED",
@@ -3999,7 +4095,7 @@
     },
     "167cd4e60e934053": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -4011,7 +4107,7 @@
     },
     "193e12142d750f3e": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -4023,7 +4119,7 @@
     },
     "83da64a6e79d3663": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -4035,7 +4131,7 @@
     },
     "b64d4071b4ac7dec": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "admin_price",
       "sev": "LOW",
@@ -4045,9 +4141,21 @@
       "problem": "Variant \"XL\": compare-at price (14000) is more than 2.2x the selling price (3500) — an implausible discount.",
       "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
     },
+    "692dd69fb16f71bd": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Nasheen Green",
+      "label": "nasheen-green",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9592321966134",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "ad549d173a0504ac": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -4059,7 +4167,7 @@
     },
     "bdbbceeaf8f7f887": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "metafields",
       "sev": "HIGH",
@@ -4069,33 +4177,21 @@
       "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
       "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
     },
-    "3ef38a4f94b80d04": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "a30e0e58a0b0ca8f": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "tags",
       "sev": "MED",
-      "title": "Shazana",
-      "label": "shazana",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9633571340342",
-      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
-      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
-    },
-    "13710ab7f4113baa": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "tags",
-      "sev": "MED",
-      "title": "Shazana Yellow",
-      "label": "shazana-yellow",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9633599160374",
+      "title": "Sibgha",
+      "label": "sibgha",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9637863456822",
       "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
       "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
     "f3cc7249d25ec2b7": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -4105,9 +4201,21 @@
       "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "347b381ff6972cee": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Sibgha Black",
+      "label": "sibgha-black",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9637886787638",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
     "515bd3143bcad51f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -4117,57 +4225,165 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "35422278590d86dc": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Darcel",
+      "label": "darcel",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638065012790",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "c9e301290ae8a3c1": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Anfel",
+      "label": "anfel",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638067044406",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "13ddf998728a2119": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Bazm-e-Noor",
+      "label": "bazm-e-noor",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638234685494",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "efadb92979b5b123": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Manijeh",
+      "label": "manijeh",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638236913718",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
     "83f56cb9b755eee0": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Manijeh",
       "label": "manijeh",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638236913718",
-      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "98d74d5e310777fe": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+    "6278fceb2027b2d5": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Aabgina",
-      "label": "aabgina",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9658925908022",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
+      "category": "tags",
+      "sev": "MED",
+      "title": "Manijeh Red",
+      "label": "manijeh-red",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638237962294",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "27f023406a2d0ce0": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Lajwanti",
+      "label": "lajwanti",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638241828918",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "f932e44ed01ceb63": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Calista black",
+      "label": "calista-black",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638271615030",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "5c230d2253bcd922": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Calista Red",
+      "label": "calista-red",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638442139702",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "fe2a87676bd78fff": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Delisha",
+      "label": "delisha",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638475989046",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
+    "6121b3aef07927c9": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Delisha Blue",
+      "label": "delisha-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9638501908534",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
     "413e16ab3275f361": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Greta Mustard",
       "label": "greta-mustard",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9658928463926",
-      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "0d273749e00bdd72": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Shahay",
       "label": "shahay",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9659099709494",
-      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "4b13c72f49dff7cb": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "metafields",
       "sev": "HIGH",
@@ -4177,21 +4393,9 @@
       "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
       "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
     },
-    "033f3c5585bbe12b": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Sibah",
-      "label": "sibah",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9665871839286",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "56acf5b8fdd8081a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -4203,19 +4407,31 @@
     },
     "c59750f6aa50b76f": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Selvaraj",
       "label": "selvaraj",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9684711440438",
-      "problem": "Only 3 unit(s) left in total across all sizes.",
+      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
+    "e0d40f1b48a3d062": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Azhyaan",
+      "label": "azhyaan",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9711962816566",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "68e9b9710d8fd813": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
@@ -4225,9 +4441,21 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "2b0e2f59b8263546": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Verdure Pista",
+      "label": "verdure-pista",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9712738500662",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "b6d44a3089706a4a": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "metafields",
       "sev": "HIGH",
@@ -4239,7 +4467,7 @@
     },
     "cac4b06dbc302600": {
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "metafields",
       "sev": "HIGH",
@@ -4249,33 +4477,33 @@
       "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
       "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
     },
-    "c46936f3f27d1d6f": {
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Alish Rust",
-      "label": "alish-rust",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9789530243126",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "f281d2b15f911413": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "status",
       "sev": "MED",
       "title": "Nazhaat Black",
       "label": "nazhaat-black",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9817676644406",
-      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
+    },
+    "2934a4a8f32a6dbd": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "HIGH",
+      "title": "Coreena",
+      "label": "coreena",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9845841297462",
+      "problem": "No piece-count tag at all. The catalogue builder groups products by these tags, so this product will be silently skipped from every wholesale catalogue.",
+      "fix": "Add exactly one of: 1 Pc Summer, 2 Pc Summer, 3 Pc Summer, 1 Pc Winter, 2 Pc Winter, 3 Pc Winter."
     },
     "4626a94c63464fec": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "metafields",
       "sev": "HIGH",
@@ -4287,7 +4515,7 @@
     },
     "b14a2d6468222439": {
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "seo_meta",
       "sev": "MED",
@@ -4297,33 +4525,33 @@
       "problem": "Meta description is 167 characters — the limit is 160.",
       "fix": "Trim it to 160 characters or fewer in the product's \"Search engine listing\" section."
     },
-    "32a8ecb013fadb19": {
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04",
-      "source": "admin",
-      "category": "metafields",
-      "sev": "HIGH",
-      "title": "Florielle",
-      "label": "florielle",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9903500132406",
-      "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
-      "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
-    },
     "1e00d6cce89fcabb": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "media",
       "sev": "LOW",
-      "title": "No image alt text (11 products)",
+      "title": "No image alt text (12 products)",
       "label": "No image alt text",
       "url": "https://www.sahibas.com/collections/all",
-      "problem": "11 live products have no alt text on any product image. Affected: Rosavira, Vasper, Creme Blue, Siham Black, Hooriya, Siminbar, Flint Black, Sonal, Shokh, Shokh Skin, Shokh Rust.",
+      "problem": "12 live products have no alt text on any product image. Affected: Rosavira, Vasper, Creme Blue, Siham Black, Hooriya, Siminbar, Flint Black, Sonal, Shokh, Shokh Skin, Shokh Rust, Gulpariahan Pink.",
       "fix": "Bulk-edit alt text in Shopify admin — use the product name plus fabric and colour."
+    },
+    "b38ba0cd872fa015": {
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "source": "admin",
+      "category": "tags",
+      "sev": "LOW",
+      "title": "Missing \"All products\" tag (1 products)",
+      "label": "Missing \"All products\" tag",
+      "url": "https://www.sahibas.com/collections/all",
+      "problem": "1 live products are missing the \"All products\" tag and will not appear in the catch-all collection. Affected: Coreena.",
+      "fix": "Bulk-add the \"All products\" tag."
     },
     "217b7a2bb3a7646d": {
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "source": "admin",
       "category": "seo_meta",
       "sev": "MED",
