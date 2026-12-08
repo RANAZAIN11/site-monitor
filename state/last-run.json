@@ -13,51 +13,15 @@
       "problem": "URL \"/products/gulpariahan\" doesn't match the product name \"Gulpairahan\" (maybe renamed).",
       "fix": "If renamed, update the handle to \"gulpairahan\" and add a redirect from the old URL."
     },
-    "b946184ed4af5d67": {
+    "cbae123e746e8137": {
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "source": "catalogue",
       "category": "stock",
       "sev": "HIGH",
-      "title": "Nazhaat Black",
-      "label": "nazhaat-black",
-      "url": "https://sahibas.com/products/nazhaat-black",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "246365a65ac51872": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Tasveeray",
-      "label": "tasveeray",
-      "url": "https://sahibas.com/products/tasveeray",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "bb1bb9a92a972dee": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Pareesa Blue",
-      "label": "pareesa-blue",
-      "url": "https://sahibas.com/products/pareesa-blue",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "bf47360974c40aa6": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Gul-e-Aasman Black",
-      "label": "gul-e-aasman-black",
-      "url": "https://sahibas.com/products/gul-e-aasman-black",
+      "title": "Azhyaan",
+      "label": "azhyaan",
+      "url": "https://sahibas.com/products/azhyaan",
       "problem": "All variants are out of stock / unavailable for purchase.",
       "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
@@ -1128,42 +1092,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8278905552950",
       "problem": "Variant \"L\": compare-at price (9999) is more than 2.2x the selling price (4000) — an implausible discount.",
       "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
-    },
-    "f3ea992f11e377a3": {
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "HIGH",
-      "title": "Veil",
-      "label": "veil",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8279193157686",
-      "problem": "Tagged for BOTH seasons at once: 1 Pc Summer + 1 Pc Winter. It will appear in the summer and the winter catalogue.",
-      "fix": "Keep only the correct season tag. If it genuinely sells year-round, set custom.season to All Season and pick one tag."
-    },
-    "f5e70960adcfa717": {
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "HIGH",
-      "title": "Veil",
-      "label": "veil",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8279193157686",
-      "problem": "Tagged \"1 Pc Summer\" but the Season metafield says \"Winter Wear\". Tag and metafield disagree.",
-      "fix": "Set custom.season to \"Summer Wear\", or fix the tag."
-    },
-    "23cd785f9bc8efa1": {
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "MED",
-      "title": "Veil",
-      "label": "veil",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8279193157686",
-      "problem": "shirt fabric is \"Linen\" (a winter fabric) but the product is tagged summer.",
-      "fix": "Either re-tag it as winter, or correct the fabric value."
     },
     "b58b220e6e3b928f": {
       "firstSeen": "2026-11-26",
@@ -2677,42 +2605,6 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "7f83fad9b16f30ea": {
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "HIGH",
-      "title": "Veil Peach",
-      "label": "veil-peach",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8814401716278",
-      "problem": "Tagged for BOTH seasons at once: 1 Pc Summer + 1 Pc Winter. It will appear in the summer and the winter catalogue.",
-      "fix": "Keep only the correct season tag. If it genuinely sells year-round, set custom.season to All Season and pick one tag."
-    },
-    "d85f5a684f1e741d": {
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "HIGH",
-      "title": "Veil Peach",
-      "label": "veil-peach",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8814401716278",
-      "problem": "Tagged \"1 Pc Summer\" but the Season metafield says \"Winter Wear\". Tag and metafield disagree.",
-      "fix": "Set custom.season to \"Summer Wear\", or fix the tag."
-    },
-    "9c7c0fdc251cc8e0": {
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "MED",
-      "title": "Veil Peach",
-      "label": "veil-peach",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8814401716278",
-      "problem": "shirt fabric is \"Linen\" (a winter fabric) but the product is tagged summer.",
-      "fix": "Either re-tag it as winter, or correct the fabric value."
-    },
     "c7e00135bc26c407": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-08",
@@ -3253,18 +3145,6 @@
       "problem": "During this sale, the retail price (3750) is at or below the wholesale price (4150). This is a loss if the sale is not intentional.",
       "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
     },
-    "9f794034262434d2": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Gul-e-Aasman Black",
-      "label": "gul-e-aasman-black",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8962849570870",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "2231d37451598fa2": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-08",
@@ -3432,18 +3312,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9135422144566",
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
-    },
-    "c0593b9ee226dcc6": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Pareesa Blue",
-      "label": "pareesa-blue",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9190963773494",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "82480453c84ee2ff": {
       "firstSeen": "2026-11-26",
@@ -3696,18 +3564,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9356026314806",
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
-    },
-    "63cdbd34ec4cf964": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Tasveeray",
-      "label": "tasveeray",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9367630020662",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "b9f1ff7106c47c29": {
       "firstSeen": "2026-12-05",
@@ -4009,18 +3865,6 @@
       "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "3e25b130c4bcc0ac": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "MED",
-      "title": "Shahay",
-      "label": "shahay",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9659099709494",
-      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
-      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
-    },
     "0d273749e00bdd72": {
       "firstSeen": "2026-12-01",
       "lastSeen": "2026-12-08",
@@ -4045,18 +3889,6 @@
       "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
       "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
-    "9e4e5e297de9b18f": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "tags",
-      "sev": "MED",
-      "title": "Faqeeha Pink",
-      "label": "faqeeha-pink",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9664269942838",
-      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
-      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
-    },
     "4b13c72f49dff7cb": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-08",
@@ -4068,6 +3900,18 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9664820183094",
       "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
       "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
+    },
+    "b81b04deff3504f1": {
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Sheermaal",
+      "label": "sheermaal",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9664820183094",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
     "56acf5b8fdd8081a": {
       "firstSeen": "2026-11-26",
@@ -4105,17 +3949,17 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "e0d40f1b48a3d062": {
-      "firstSeen": "2026-12-05",
+    "46ab496a099611e5": {
+      "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
       "source": "admin",
       "category": "status",
-      "sev": "MED",
+      "sev": "HIGH",
       "title": "Azhyaan",
       "label": "azhyaan",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9711962816566",
-      "problem": "Only 1 unit(s) left in total across all sizes.",
-      "fix": "Restock soon or plan to retire the article."
+      "problem": "Live on the store but completely out of stock across every size.",
+      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "68e9b9710d8fd813": {
       "firstSeen": "2026-12-01",
@@ -4188,18 +4032,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9789666492470",
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
-    },
-    "1aed75f18a9ebfc1": {
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-08",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Nazhaat Black",
-      "label": "nazhaat-black",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9817676644406",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "4626a94c63464fec": {
       "firstSeen": "2026-11-28",
