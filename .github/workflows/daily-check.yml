@@ -2,31 +2,60 @@ name: Daily site morning check
 
 on:
   schedule:
-    # 6:17 AM Pakistan (PKT = UTC+5)  ->  01:17 UTC
-    # Early + an odd minute on purpose: GitHub's free scheduler is busiest at the
-    # top of the hour and can run 1-3h late, so we start early and off-peak so the
-    # team gets the mail well before noon even on a slow day.
-    - cron: "17 1 * * *"
+    # Goal: team mail lands in the Pakistan morning, before 12:00 PKT.
+    # GitHub's free scheduler runs late or drops runs, so we schedule several
+    # attempts through the night/morning. The "Guard" step below makes sure only
+    # the FIRST attempt of each Pakistan day actually does the work (and sends
+    # the mail); later attempts exit in a few seconds.
+    #   UTC time  ->  PKT
+    - cron: "17 20 * * *"   # 01:17
+    - cron: "43 22 * * *"   # 03:43
+    - cron: "11 0 * * *"    # 05:11
+    - cron: "17 1 * * *"    # 06:17
+    - cron: "41 2 * * *"    # 07:41
+    - cron: "7 4 * * *"     # 09:07
   workflow_dispatch: {}
 
 # Needed so the run can commit the diff-state snapshot back to the repo.
 permissions:
   contents: write
+  actions: read   # lets the Guard step list today's earlier runs
 
 jobs:
   check:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      - name: Guard - skip if already done today (PKT)
+        id: guard
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Start of today in Pakistan, expressed in UTC
+          since=$(TZ=Asia/Karachi date -d "today 00:00" -u +%Y-%m-%dT%H:%M:%SZ)
+          done_count=$(gh api "repos/${{ github.repository }}/actions/workflows/daily-check.yml/runs?status=success&created=>=${since}&per_page=50" \
+            --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length")
+          echo "Successful runs since ${since}: ${done_count}"
+          if [ "${done_count:-0}" -gt 0 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Already ran today - skipping."
+          fi
+
       - uses: actions/checkout@v4
+        if: steps.guard.outputs.skip != 'true'
       - uses: actions/setup-node@v4
+        if: steps.guard.outputs.skip != 'true'
         with:
           node-version: "20"
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: npm install
       - name: Install Playwright (Chromium)
+        if: steps.guard.outputs.skip != 'true'
         run: npx playwright install --with-deps chromium
       - name: Run morning check
+        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -52,7 +81,7 @@ jobs:
       # if: always() -> state is committed even if the email step above failed
       # (the snapshot is written to disk before any email is sent).
       - name: Persist diff state
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           if [ -n "$(git status --porcelain state/)" ]; then
             git config user.name "site-monitor-bot"
