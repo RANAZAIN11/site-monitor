@@ -1,78 +1,6 @@
 {
   "generatedAt": "2026-12-14",
   "open": {
-    "4b6aa2591ecf8c04": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Nafasat",
-      "label": "nafasat",
-      "url": "https://sahibas.com/products/nafasat",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "a3c0d742c8fb5c1e": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Fariba Black",
-      "label": "fariba-black",
-      "url": "https://sahibas.com/products/fariba-black",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "7fd0c17cdc8bc2e5": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Taliya Maroon",
-      "label": "taliya-maroon-1",
-      "url": "https://sahibas.com/products/taliya-maroon-1",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "6b040a54016a1e4c": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Hadiqa",
-      "label": "hadiqa",
-      "url": "https://sahibas.com/products/hadiqa",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "57fb7a1c99192ee9": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Sibgha Black",
-      "label": "sibgha-black",
-      "url": "https://sahibas.com/products/sibgha-black",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "af9179d3a8c450fd": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Siham Lilac",
-      "label": "siham-lilac",
-      "url": "https://sahibas.com/products/siham-lilac",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
     "72cb2a82a4ac66ea": {
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
@@ -84,102 +12,6 @@
       "url": "https://sahibas.com/products/nayal",
       "problem": "Variant \"S\" has a compare-at price (Rs 25.00) that is <= the selling price (Rs 28.00) — shows a fake/zero/negative discount badge on the storefront.",
       "fix": "In admin > Products > \"Nayal\", either clear the compare-at price for this variant or set it higher than the selling price."
-    },
-    "71bf200ae6792754": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Patricia",
-      "label": "patricia",
-      "url": "https://sahibas.com/products/patricia",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "7c99afd92a8449b8": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Ayika",
-      "label": "ayika",
-      "url": "https://sahibas.com/products/ayika",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "8fa83636f6c58425": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Kriti Black",
-      "label": "kriti-black-stitched",
-      "url": "https://sahibas.com/products/kriti-black-stitched",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "2da4fd777a187868": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Vanzila",
-      "label": "vanzila",
-      "url": "https://sahibas.com/products/vanzila",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "cdc68c0f1ad096a3": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Najat",
-      "label": "najat",
-      "url": "https://sahibas.com/products/najat",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "ffbda607e5ee5d26": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Paarizaad Navy",
-      "label": "paarizaad-navy",
-      "url": "https://sahibas.com/products/paarizaad-navy",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "2be38c56d33a6392": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Baikal Blue",
-      "label": "baikal-blue",
-      "url": "https://sahibas.com/products/baikal-blue",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
-    },
-    "94574db3256fc553": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "catalogue",
-      "category": "stock",
-      "sev": "HIGH",
-      "title": "Morni white",
-      "label": "morni-white",
-      "url": "https://sahibas.com/products/morni-white",
-      "problem": "All variants are out of stock / unavailable for purchase.",
-      "fix": "Restock inventory in admin, or if it's discontinued, unpublish/archive the product instead of leaving a dead, unbuyable listing live."
     },
     "b279f5ed4274ff7f": {
       "firstSeen": "2026-09-05",
@@ -228,18 +60,6 @@
       "url": "https://sahibas.com/products/evening-rose",
       "problem": "4 image(s) missing alt text.",
       "fix": "Add descriptive alt text to these images in admin (accessibility + image SEO)."
-    },
-    "217865e28f7bd20b": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Kriti Black",
-      "label": "kriti-black-stitched",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8119460495414",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "49bd32cbf3e30c5c": {
       "firstSeen": "2026-11-26",
@@ -505,6 +325,18 @@
       "problem": "Variant \"XL\": compare-at price (9998) is more than 2.2x the selling price (3999) — an implausible discount.",
       "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
     },
+    "408e3ef082177328": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "admin_price",
+      "sev": "MED",
+      "title": "Valentina Frozi",
+      "label": "valentina-frozi",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8129398243382",
+      "problem": "During this sale, the retail price (3750) is at or below the wholesale price (4000). This is a loss if the sale is not intentional.",
+      "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
+    },
     "28249df094a59ddd": {
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-12-14",
@@ -733,17 +565,65 @@
       "problem": "Variant \"L\": compare-at price (9999) is more than 2.2x the selling price (4500) — an implausible discount.",
       "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
     },
-    "64c6d70085f12f87": {
-      "firstSeen": "2026-12-13",
+    "a35784da8882ff93": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "admin_price",
+      "sev": "MED",
+      "title": "Sombrero (blue)",
+      "label": "sombrero-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8138039394358",
+      "problem": "During this sale, the retail price (3499) is at or below the wholesale price (3650). This is a loss if the sale is not intentional.",
+      "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
+    },
+    "aa52bb3fd60a8b5b": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "admin_price",
+      "sev": "LOW",
+      "title": "Sombrero (blue)",
+      "label": "sombrero-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8138039394358",
+      "problem": "Variant \"S / Khaddar\": compare-at price (9500) is more than 2.2x the selling price (3499) — an implausible discount.",
+      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
+    },
+    "7859d000a0ab6252": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "admin_price",
+      "sev": "LOW",
+      "title": "Sombrero (blue)",
+      "label": "sombrero-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8138039394358",
+      "problem": "Variant \"M / Khaddar\": compare-at price (9500) is more than 2.2x the selling price (3499) — an implausible discount.",
+      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
+    },
+    "9396b8070a242807": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "admin_price",
+      "sev": "LOW",
+      "title": "Sombrero (blue)",
+      "label": "sombrero-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8138039394358",
+      "problem": "Variant \"L / Khaddar\": compare-at price (9500) is more than 2.2x the selling price (3499) — an implausible discount.",
+      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
+    },
+    "5b5d9959948799db": {
+      "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "source": "admin",
       "category": "status",
-      "sev": "HIGH",
-      "title": "Morni white",
-      "label": "morni-white",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8137688481846",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
+      "sev": "MED",
+      "title": "Sombrero (blue)",
+      "label": "sombrero-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8138039394358",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
     },
     "131e1cc2b56aca91": {
       "firstSeen": "2026-11-26",
@@ -768,18 +648,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8139139481654",
       "problem": "During this sale, the retail price (3000) is at or below the wholesale price (3350). This is a loss if the sale is not intentional.",
       "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
-    },
-    "1141223dbbc30946": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Vanzila",
-      "label": "vanzila",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8139252105270",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "e5411cf88695a90c": {
       "firstSeen": "2026-11-26",
@@ -840,6 +708,30 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8139711840310",
       "problem": "Variant \"XL\": compare-at price (9900) is more than 2.2x the selling price (4000) — an implausible discount.",
       "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
+    },
+    "7e5b90f4e70ea0ed": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "metafields",
+      "sev": "HIGH",
+      "title": "Rameen",
+      "label": "rameen",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8139726913590",
+      "problem": "Metafield \"Number Of Pieces\" (custom.number_of_pieces) is empty.",
+      "fix": "Fill in Number Of Pieces on the product page."
+    },
+    "d8daa00d274ada6c": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Rameen",
+      "label": "rameen",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8139726913590",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
     },
     "78fb170dc6ab0e7c": {
       "firstSeen": "2026-11-26",
@@ -972,66 +864,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153667895350",
       "problem": "During this sale, the retail price (3250) is at or below the wholesale price (4250). This is a loss if the sale is not intentional.",
       "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
-    },
-    "de72da67be93bd72": {
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "admin_price",
-      "sev": "LOW",
-      "title": "Hadiqa",
-      "label": "hadiqa",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153684705334",
-      "problem": "Variant \"S / Dhanak\": compare-at price (9999) is more than 2.2x the selling price (4500) — an implausible discount.",
-      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
-    },
-    "77406e461951ad13": {
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "admin_price",
-      "sev": "LOW",
-      "title": "Hadiqa",
-      "label": "hadiqa",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153684705334",
-      "problem": "Variant \"M / Dhanak\": compare-at price (9999) is more than 2.2x the selling price (4500) — an implausible discount.",
-      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
-    },
-    "717830ee5f5bbf15": {
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "admin_price",
-      "sev": "LOW",
-      "title": "Hadiqa",
-      "label": "hadiqa",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153684705334",
-      "problem": "Variant \"L / Dhanak\": compare-at price (9999) is more than 2.2x the selling price (4500) — an implausible discount.",
-      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
-    },
-    "0fdda3b502eca2e5": {
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "admin_price",
-      "sev": "LOW",
-      "title": "Hadiqa",
-      "label": "hadiqa",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153684705334",
-      "problem": "Variant \"XL / Dhanak\": compare-at price (9999) is more than 2.2x the selling price (4500) — an implausible discount.",
-      "fix": "Check the compare-at price; inflated discounts can trip ad-platform review."
-    },
-    "140842a54067958c": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Hadiqa",
-      "label": "hadiqa",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8153684705334",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "04dea92e1116f4eb": {
       "firstSeen": "2026-11-26",
@@ -2413,18 +2245,6 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "dd4466483166d4af": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Baikal Blue",
-      "label": "baikal-blue",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8754723487798",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "2be590d016441737": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-14",
@@ -2484,6 +2304,18 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/8754750652470",
       "problem": "During this sale, the retail price (3999) is at or below the wholesale price (4200). This is a loss if the sale is not intentional.",
       "fix": "Confirm this sale/discount is deliberate and time-limited. If not, raise the sale price above the wholesale price or end the discount."
+    },
+    "d6269697943ae62b": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Fine",
+      "label": "fine",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8754754781238",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
     },
     "51c3d4dba419207e": {
       "firstSeen": "2026-12-01",
@@ -3157,6 +2989,18 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "262a919eef346c70": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Zayna - Pista",
+      "label": "zayna-pista",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/8870189858870",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "7638b6b1d1feaa9a": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-14",
@@ -3709,18 +3553,6 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "7a04405f0a461a99": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Taliya Maroon",
-      "label": "taliya-maroon-1",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9009710825526",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "7be49fcbf6ca29c7": {
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-14",
@@ -3925,18 +3757,6 @@
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "d75cdc8bc7b4cdc4": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Paarizaad Navy",
-      "label": "paarizaad-navy",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9287015694390",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "4d9c2747e64e2205": {
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-14",
@@ -4032,18 +3852,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9320751235126",
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
-    },
-    "a2e1b54c5904e50a": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Siham Lilac",
-      "label": "siham-lilac",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9332863074358",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "8215a2b7c387219c": {
       "firstSeen": "2026-11-26",
@@ -4141,17 +3949,17 @@
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "0567114f7dc5eff9": {
+    "850241773f012b39": {
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "source": "admin",
       "category": "status",
-      "sev": "HIGH",
-      "title": "Patricia",
-      "label": "patricia",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9399892181046",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
+      "sev": "MED",
+      "title": "Anamta",
+      "label": "anamta",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9406043586614",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
     },
     "9dec9ba1828e9b08": {
       "firstSeen": "2026-12-10",
@@ -4177,18 +3985,6 @@
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "1922586383956f11": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Nafasat",
-      "label": "nafasat",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9444366811190",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "8b14911fcbe7619d": {
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-14",
@@ -4200,18 +3996,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9473737523254",
       "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
-    },
-    "6f902b979cb4e5ce": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Najat",
-      "label": "najat",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9484982222902",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "f486ab1499f53620": {
       "firstSeen": "2026-12-10",
@@ -4417,15 +4201,15 @@
       "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "f13aa13c759b5e5e": {
+    "41b0d403acd11bca": {
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "source": "admin",
       "category": "status",
       "sev": "MED",
-      "title": "Ishqiya Black",
-      "label": "ishqiya-black",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9609278062646",
+      "title": "Tazetta Blue",
+      "label": "tazetta-blue",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9592766234678",
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
@@ -4464,18 +4248,6 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9614596866102",
       "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
       "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
-    },
-    "16d6595becbc2545": {
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Sibgha Black",
-      "label": "sibgha-black",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9637886787638",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
     },
     "83f56cb9b755eee0": {
       "firstSeen": "2026-11-28",
@@ -4585,18 +4357,6 @@
       "problem": "Still tagged \"new arrival\" but it was created 36 days ago (over 30).",
       "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
-    "d3dccd4b5ae67fe5": {
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "status",
-      "sev": "HIGH",
-      "title": "Fariba Black",
-      "label": "fariba-black",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9684470399030",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
-    },
     "57bb7982e333481e": {
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-14",
@@ -4645,6 +4405,18 @@
       "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
       "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
+    "d3df045c74225938": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Aroos",
+      "label": "aroos-1",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9709457702966",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
+    },
     "ddfb50e03840ebbe": {
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-14",
@@ -4656,6 +4428,18 @@
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9709457702966",
       "problem": "Only 2 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
+    },
+    "17626cb9d496a390": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "tags",
+      "sev": "MED",
+      "title": "Aroos Black",
+      "label": "aroos-black",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9709473726518",
+      "problem": "Still tagged \"new arrival\" but it was created 31 days ago (over 30).",
+      "fix": "Remove the \"new arrival\" tag and move it into its regular category."
     },
     "d9bc0c0621750db1": {
       "firstSeen": "2026-12-06",
@@ -4702,7 +4486,7 @@
       "title": "Verdure Pista",
       "label": "verdure-pista",
       "url": "https://admin.shopify.com/store/sahiba-clothing/products/9712738500662",
-      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "problem": "Only 1 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
     "dca5627cdfdd0703": {
@@ -4753,6 +4537,18 @@
       "problem": "Only 4 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
+    "05d69973535d8f10": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "status",
+      "sev": "MED",
+      "title": "Stella Brown",
+      "label": "stella-brown",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9749476868150",
+      "problem": "Only 4 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
+    },
     "5f86dd0ccc674e69": {
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-14",
@@ -4789,29 +4585,17 @@
       "problem": "Only 3 unit(s) left in total across all sizes.",
       "fix": "Restock soon or plan to retire the article."
     },
-    "4626a94c63464fec": {
-      "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-14",
-      "source": "admin",
-      "category": "metafields",
-      "sev": "HIGH",
-      "title": "Ayika",
-      "label": "ayika",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9846101671990",
-      "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
-      "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
-    },
-    "104e98aa7bc59e15": {
-      "firstSeen": "2026-12-13",
+    "f281d2b15f911413": {
+      "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "source": "admin",
       "category": "status",
-      "sev": "HIGH",
-      "title": "Ayika",
-      "label": "ayika",
-      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9846101671990",
-      "problem": "Live on the store but completely out of stock across every size.",
-      "fix": "Restock it or set it to Draft so customers do not land on a dead page."
+      "sev": "MED",
+      "title": "Nazhaat Black",
+      "label": "nazhaat-black",
+      "url": "https://admin.shopify.com/store/sahiba-clothing/products/9817676644406",
+      "problem": "Only 2 unit(s) left in total across all sizes.",
+      "fix": "Restock soon or plan to retire the article."
     },
     "2b08aa94b77ce80a": {
       "firstSeen": "2026-12-06",
@@ -4933,16 +4717,28 @@
       "problem": "Metafield \"Wholesale Price\" (custom.wholesale_price) is empty.",
       "fix": "Fill it in — the wholesale catalogue builder cannot price this product without it."
     },
-    "3c753c863be2486a": {
+    "118999446df23fbf": {
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "source": "admin",
+      "category": "media",
+      "sev": "LOW",
+      "title": "No image alt text (4 products)",
+      "label": "No image alt text",
+      "url": "https://www.sahibas.com/collections/all",
+      "problem": "4 live products have no alt text on any product image. Affected: Valentina Frozi, Sombrero (blue), Rameen, Fine.",
+      "fix": "Bulk-edit alt text in Shopify admin — use the product name plus fabric and colour."
+    },
+    "25af18d7ce04d241": {
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-14",
       "source": "admin",
       "category": "metafields",
       "sev": "LOW",
-      "title": "No size chart (2 products)",
+      "title": "No size chart (3 products)",
       "label": "No size chart",
       "url": "https://www.sahibas.com/collections/all",
-      "problem": "2 live products have neither a size_chart nor a size_chart_table metafield. Affected: Ikrima, Ikleel.",
+      "problem": "3 live products have neither a size_chart nor a size_chart_table metafield. Affected: Rameen, Ikrima, Ikleel.",
       "fix": "Attach the standard size chart via bulk edit."
     }
   }
