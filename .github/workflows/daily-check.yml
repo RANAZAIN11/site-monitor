@@ -33,7 +33,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           # Start of today in Pakistan, expressed in UTC
-          since=$(TZ=Asia/Karachi date -d "today 00:00" -u +%Y-%m-%dT%H:%M:%SZ)
+          # NOTE: do not combine -u with TZ= here, -u forces UTC and the day would start at 05:00 PKT
+          start_epoch=$(TZ=Asia/Karachi date -d "today 00:00" +%s)
+          since=$(date -u -d "@${start_epoch}" +%Y-%m-%dT%H:%M:%SZ)
           done_count=$(gh api "repos/${{ github.repository }}/actions/workflows/daily-check.yml/runs?status=success&created=>=${since}&per_page=50" \
             --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length")
           echo "Successful runs since ${since}: ${done_count}"
