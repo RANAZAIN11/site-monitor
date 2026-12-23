@@ -4,12 +4,15 @@
 // Optional: set a GEMINI_MODEL secret to force a specific model name.
 
 const API_BASE = "https://generativelanguage.googleapis.com/v1beta";
+const MAX_PROBES = 10;
 
 async function candidateModels(key) {
   const list = [];
   if (process.env.GEMINI_MODEL) {
     list.push("models/" + process.env.GEMINI_MODEL.replace(/^models\//, ""));
   }
+  // Stable aliases first, so a normal day needs only one probe.
+  list.push("models/gemini-flash-latest", "models/gemini-flash-lite-latest");
   try {
     const resp = await fetch(`${API_BASE}/models?key=${key}`);
     if (resp.ok) {
@@ -22,17 +25,14 @@ async function candidateModels(key) {
       for (const m of [...flash, ...rest]) list.push(m.name);
     }
   } catch {}
-  for (const n of [
-    "models/gemini-flash-latest",
-    "models/gemini-flash-lite-latest",
-    "models/gemini-1.5-flash-latest",
-    "models/gemini-1.5-flash",
-  ]) {
-    list.push(n);
-  }
-  return [...new Set(list)];
+  // Skip speech / image / music / agent models: they cannot do this job.
+  const textOnly = list.filter(
+    (n) => !/tts|image|banana|transcribe|lyria|omni|robotics|computer-use|antigravity/i.test(n)
+  );
+  return [...new Set(textOnly)].slice(0, MAX_PROBES);
 }
 
+// Returns "" when the model works, otherwise why it did not.
 async function probe(model, key) {
   try {
     const resp = await fetch(`${API_BASE}/${model}:generateContent?key=${key}`, {
@@ -43,18 +43,30 @@ async function probe(model, key) {
         generationConfig: { maxOutputTokens: 5 },
       }),
     });
-    return resp.ok;
-  } catch {
-    return false;
+    if (resp.ok) return "";
+    const body = await resp.text();
+    let message = body;
+    try {
+      message = JSON.parse(body).error.message;
+    } catch {}
+    return `HTTP ${resp.status}: ${message.replace(/\s+/g, " ").slice(0, 200)}`;
+  } catch (e) {
+    return `network error: ${e.message}`;
   }
 }
 
 async function pickWorkingModel(key) {
   const candidates = await candidateModels(key);
+  const reasons = new Set();
   for (const model of candidates) {
-    if (await probe(model, key)) return model;
+    const reason = await probe(model, key);
+    if (!reason) return model;
+    console.log(`Gemini probe failed for ${model}: ${reason}`);
+    reasons.add(reason);
   }
-  throw new Error("No usable Gemini model for this key. Tried: " + candidates.join(", "));
+  throw new Error(
+    `No usable Gemini model (${candidates.length} tried). ${[...reasons].slice(0, 2).join(" | ")}`
+  );
 }
 
 export async function analyze(siteName, results) {

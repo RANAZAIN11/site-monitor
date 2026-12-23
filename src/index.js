@@ -32,7 +32,14 @@ async function main() {
   // 1) Front-end page look (screenshots -> Gemini)
   const results = await checkSite(config);
   console.log("Pages checked. Sending to Gemini for front-end analysis\u2026");
-  const frontEnd = await analyze(config.siteName, results);
+  // Never fatal: if Gemini is down or out of quota, the other audits still go out.
+  let frontEnd;
+  try {
+    frontEnd = await analyze(config.siteName, results);
+  } catch (e) {
+    console.error("Gemini front-end review failed (non-fatal):", e.message);
+    frontEnd = `AI visual review was not available today, so page layout was not checked.\nReason: ${e.message}`;
+  }
 
   // 2) On-page SEO check (title, meta description, H1, alt text) — rule-based, no AI
   const seo = auditSeo(results);
